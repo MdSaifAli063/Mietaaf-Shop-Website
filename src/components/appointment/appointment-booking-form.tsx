@@ -116,7 +116,7 @@ export function AppointmentBookingForm() {
           <Input name="email" type="email" placeholder="you@example.com" />
         </Field>
         <Field label="City / area">
-          <Input name="city" required placeholder="Bengaluru, Shivaji Nagar..." />
+          <Input name="city" required placeholder="Bengaluru, Shivajinagar..." />
         </Field>
         <div className="sm:col-span-2">
           <Field label="Home visit address">

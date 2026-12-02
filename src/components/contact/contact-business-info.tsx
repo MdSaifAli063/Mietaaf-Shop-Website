@@ -3,7 +3,11 @@
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { useSiteSettings } from "@/hooks/use-site-settings";
-import { SITE_GOOGLE_BUSINESS_PROFILE_URL } from "@/lib/site-contact";
+import {
+  getSiteMapsEmbedSrc,
+  getSiteMapsUrl,
+  SITE_GOOGLE_BUSINESS_PROFILE_URL,
+} from "@/lib/site-contact";
 
 function ContactChip({ icon: Icon, label, children }: { icon: typeof Phone; label: string; children: React.ReactNode }) {
   return (
@@ -44,8 +48,8 @@ export function ContactBusinessDetails() {
 
 export function ContactBusinessMap() {
   const { settings } = useSiteSettings();
-  const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(`${settings.address}, India`)}&hl=en&z=16&output=embed`;
-  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(settings.address)}`;
+  const mapSrc = getSiteMapsEmbedSrc(settings.address);
+  const mapUrl = getSiteMapsUrl(settings.address);
   return (
     <section aria-label="Map" className="mt-12 sm:mt-16">
       <div className="overflow-hidden rounded-xl border border-border/60 bg-card/80 shadow-sm ring-1 ring-black/5 dark:ring-white/10">
