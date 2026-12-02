@@ -55,7 +55,7 @@ export function SiteJsonLd() {
         "@id": `${base}/#bengaluru-studio`,
         name: SITE_NAME,
         alternateName: "Mietaaf Bengaluru Studio",
-        description: "Mietaaf Couture's appointment-based menswear studio in Shivaji Nagar, Bengaluru (Bangalore), for custom-tailored suits, sherwanis, wedding outfits and personal fittings.",
+        description: "Mietaaf Couture's appointment-based menswear studio at Shop No. 34, Plazzo Mall, No. 63, Ibrahim Sahib St, off Commercial Street, Tasker Town, Shivaji Nagar, Bengaluru, Karnataka 560001, for custom-tailored suits, sherwanis, wedding outfits and personal fittings.",
         url: absoluteUrl("/contact"),
         image: absoluteUrl("/about/about-atelier-fitting.webp"),
         parentOrganization: { "@id": `${base}/#organization` },

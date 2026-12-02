@@ -13,7 +13,8 @@ export function BrandIntroduction() {
         <div>
           <p className="max-w-xl text-sm leading-7 text-muted-foreground">
             Suits for your everyday presence. Sherwanis for your biggest moments. Discover custom-tailored suits,
-            wedding menswear and Indo-Western tailoring at our studio in Shivaji Nagar, Bengaluru (Bangalore).
+            wedding menswear and Indo-Western tailoring at our studio at Shop No. 34, Plazzo Mall, No. 63,
+            Ibrahim Sahib St, off Commercial Street, Tasker Town, Shivaji Nagar, Bengaluru, Karnataka 560001.
             Visit by appointment, request a doorstep consultation, and confirm your order through WhatsApp.
           </p>
           <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1">

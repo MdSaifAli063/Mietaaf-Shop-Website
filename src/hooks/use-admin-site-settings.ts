@@ -1,9 +1,10 @@
-﻿"use client";
+"use client";
 
 import { useSyncExternalStore } from "react";
 import { doc, onSnapshot, type Unsubscribe } from "firebase/firestore";
 import { getFirebaseDb } from "@/firebase/client";
 import { DEFAULT_SITE_SETTINGS } from "@/lib/site-settings";
+import { resolveSiteAddress } from "@/lib/site-contact";
 import type { SiteSettings } from "@/types";
 
 type SettingsSnapshot = { settings: SiteSettings; loading: boolean; error: boolean };
@@ -34,6 +35,7 @@ function startSync() {
         settings: {
           ...DEFAULT_SITE_SETTINGS,
           ...(snapshot.exists() ? (snapshot.data() as Partial<SiteSettings>) : {}),
+          address: resolveSiteAddress(snapshot.exists() ? (snapshot.data() as Partial<SiteSettings>).address : undefined),
         },
         loading: false,
         error: false,

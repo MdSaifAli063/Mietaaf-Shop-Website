@@ -12,14 +12,14 @@ import { PageJsonLd, BreadcrumbJsonLd } from "@/components/seo/json-ld";
 export const metadata: Metadata = publicPageMetadata({
   title: "Contact & Bangalore Studio",
   description:
-    "Visit Mietaaf Couture in Shivaji Nagar, Bangalore (Bengaluru). Contact our team for custom-tailored suits, wedding menswear, studio appointments and doorstep fittings.",
+    "Visit Mietaaf Couture at Shop No. 34, Plazzo Mall, No. 63, Ibrahim Sahib St, off Commercial Street, Tasker Town, Shivaji Nagar, Bengaluru, Karnataka 560001.",
   path: "/contact",
 });
 
 export default function ContactPage() {
   return (
     <PageEnter>
-      <PageJsonLd type="ContactPage" title="Contact Mietaaf Couture in Bangalore" description="Studio visits by appointment in Shivaji Nagar, Bengaluru, with WhatsApp assistance for orders and fittings." path="/contact" />
+      <PageJsonLd type="ContactPage" title="Contact Mietaaf Couture in Bangalore" description="Studio visits by appointment at Shop No. 34, Plazzo Mall, No. 63, Ibrahim Sahib St, off Commercial Street, Tasker Town, Shivaji Nagar, Bengaluru, Karnataka 560001, with WhatsApp assistance for orders and fittings." path="/contact" />
       <BreadcrumbJsonLd items={[{ name: "Home", url: "/" }, { name: "Contact", url: "/contact" }]} />
       <div className="min-h-screen bg-surface-paper dark:bg-[#181613]">
         <div className={`${PAGE_CONTAINER} ${PAGE_PY} min-w-0`}>
